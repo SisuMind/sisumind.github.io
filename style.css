@@ -7,3 +7,5 @@
 @media(max-width:560px){.contact{align-items:flex-start;flex-direction:column;padding-top:48px;padding-bottom:48px}.contact h2{font-size:22px}.footer-contact{display:none}}
 @media(max-width:800px){.games{padding-bottom:70px}}
 @media(max-width:560px){.game-grid{grid-template-columns:1fr;gap:10px}.games-head h2{font-size:29px}.game-card{padding:18px 16px 14px}}
+.brand-logo{background:var(--green) url("assets/sisumind-icon.svg") center/cover no-repeat}
+.footer .brand-logo{border-radius:7px}

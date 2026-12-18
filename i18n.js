@@ -308,9 +308,23 @@
 
     function focusOption(i) { options[i].focus(); }
 
+    // Keep the list inside the viewport: it opens under the trigger's left edge,
+    // and flips to the right edge when there is not enough room on the right.
+    function place() {
+      var edge = 12;
+      list.classList.remove('align-right');
+      var rect = list.getBoundingClientRect();
+      if (rect.right > window.innerWidth - edge) {
+        list.classList.add('align-right');
+        rect = list.getBoundingClientRect();
+      }
+      if (rect.left < edge) list.classList.remove('align-right');
+    }
+
     function open(moveFocus) {
       list.hidden = false;
       trigger.setAttribute('aria-expanded', 'true');
+      place();
       if (moveFocus) focusOption(selectedIndex());
     }
 
@@ -361,6 +375,10 @@
 
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && isOpen()) close(true);
+    });
+
+    window.addEventListener('resize', function () {
+      if (isOpen()) place();
     });
   }
 

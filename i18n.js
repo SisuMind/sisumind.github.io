@@ -18,6 +18,7 @@
 
       nav_product: '产品',
       nav_about: '关于',
+      nav_personal: '关于我',
 
       hero_eyebrow: '以清晰愿景，打造长期价值',
       hero_title: '给好奇心一点<br><em>慢慢生长</em>的空间。',
@@ -83,6 +84,7 @@
 
       nav_product: 'Products',
       nav_about: 'About',
+      nav_personal: 'About me',
 
       hero_eyebrow: 'Building long-term value with a clear vision',
       hero_title: 'Give curiosity<br>a little room<br>to <em>grow slowly</em>.',
@@ -148,6 +150,7 @@
 
       nav_product: 'Tuotteet',
       nav_about: 'Tietoa',
+      nav_personal: 'Minusta',
 
       hero_eyebrow: 'Pitkän aikavälin arvoa selkeällä visiolla',
       hero_title: 'Uteliaisuudelle<br>tilaa <em>kasvaa hitaasti</em>.',

@@ -6,6 +6,10 @@ Organization homepage for [sisumind.org](https://sisumind.org), published with G
 
 The landing page presents SisuMind as an organization with a long-term product vision: building resilient software and intelligent tools with Nordic clarity. Finnish Learn is the featured product, followed by a games section linking to Chess and Sudoku, and a link to the Quant Core project.
 
+## Personal profile
+
+The English profile at [sisumind.org/about/](https://sisumind.org/about/) introduces Eelis Teng, engineering focus areas, selected projects and contact links. Its content and styles live in `about/index.html` and `about/about.css`. Professional roles and dates can be added there when available.
+
 ## Languages
 
 The homepage is available in Chinese, English and Finnish. Text lives in `i18n.js` as three dictionaries; elements in `index.html` are tagged with `data-i18n`, `data-i18n-html` or `data-i18n-aria` keys.

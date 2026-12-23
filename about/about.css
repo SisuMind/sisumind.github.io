@@ -41,12 +41,19 @@ h2 { margin-bottom: 18px; font-size: clamp(27px, 3.5vw, 38px); letter-spacing: -
 .tags li { padding: 8px 13px; border: 1px solid #d6ddcc; border-radius: 99px; background: #f8f9f3; color: #4c5944; font-size: 13px; font-weight: 600; }
 .work { padding-block: 78px; }
 .work-list { margin-top: 29px; border-top: 1px solid var(--line); }
-.work-item { display: grid; grid-template-columns: 42px 1fr auto; gap: 18px; align-items: start; padding: 25px 0; border-bottom: 1px solid var(--line); }
-.work-number { color: #78866b; font-size: 12px; font-weight: 700; letter-spacing: .08em; padding-top: 5px; }
-.work-item h3 { font-size: 22px; letter-spacing: -.04em; margin-bottom: 7px; }
-.work-item p, .contact p:not(.kicker) { color: var(--muted); font-size: 15px; line-height: 1.7; margin-bottom: 6px; }
-.work-item .stack { color: #748465; font-size: 12px; font-weight: 600; }
-.work-item a { color: var(--muted); font-size: 13px; font-weight: 600; padding-top: 5px; }
+.employer { padding: 28px 0; border-bottom: 1px solid var(--line); }
+.employer-heading { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
+.employer-heading h3 { font-size: 22px; letter-spacing: -.04em; margin-bottom: 5px; }
+.employer-heading p { margin: 0; color: #557535; font-weight: 600; font-size: 15px; }
+.employer-heading > span, .project-date { color: var(--muted); font-size: 12px; font-weight: 600; }
+.employer-heading > span { white-space: nowrap; padding-top: 5px; }
+.project-details { margin-top: 22px; border-left: 2px solid #d6ddcc; padding-left: 22px; }
+.work-project + .work-project { margin-top: 24px; }
+.project-date { margin: 0 0 5px; }
+.work-project h4 { margin: 0 0 8px; font-size: 18px; letter-spacing: -.025em; }
+.work-project ul { margin: 0; padding-left: 19px; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.work-project li + li { margin-top: 4px; }
+.contact p:not(.kicker) { color: var(--muted); font-size: 15px; line-height: 1.7; margin-bottom: 6px; }
 .contact-band { background: #e8eedc; border-top: 1px solid #dce5cf; }
 .contact { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 48px; }
 .contact h2 { margin-bottom: 8px; }
@@ -60,8 +67,8 @@ h2 { margin-bottom: 18px; font-size: clamp(27px, 3.5vw, 38px); letter-spacing: -
   .intro { grid-template-columns: 1fr; gap: 30px; padding-block: 45px; }
   .monogram { min-height: 220px; max-height: 300px; }
   .focus, .work { padding-block: 40px; }
-  .work-item { grid-template-columns: 30px 1fr; gap: 9px; }
-  .work-item a { grid-column: 2; }
+  .employer-heading { flex-direction: column; gap: 4px; }
+  .project-details { padding-left: 15px; }
   .contact { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

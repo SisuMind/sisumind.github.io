@@ -8,7 +8,7 @@ The landing page presents SisuMind as an organization with a long-term product v
 
 ## Personal profile
 
-The English profile at [sisumind.org/about/](https://sisumind.org/about/) introduces Eelis Teng, engineering focus areas, selected projects and contact links. Its content and styles live in `about/index.html` and `about/about.css`. Professional roles and dates can be added there when available.
+The English profile at [sisumind.org/about/](https://sisumind.org/about/) introduces Eelis Teng, engineering focus areas, professional experience and contact links. Its content and styles live in `about/index.html` and `about/about.css`.
 
 ## Languages
 
